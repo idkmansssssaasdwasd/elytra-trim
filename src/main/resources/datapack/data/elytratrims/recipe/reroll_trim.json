@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:ominous_trial_key",
+  "base": "minecraft:elytra",
+  "addition": "#minecraft:trim_materials",
+  "result": {
+    "id": "minecraft:elytra"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "asset_id": "elytratrims:gems",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.elytratrims.gems",
+    "fallback": "Gems Armor Trim"
+  }
+}

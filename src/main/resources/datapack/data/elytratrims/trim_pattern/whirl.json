@@ -1,0 +1,8 @@
+{
+  "asset_id": "elytratrims:whirl",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.elytratrims.whirl",
+    "fallback": "Whirl Armor Trim"
+  }
+}

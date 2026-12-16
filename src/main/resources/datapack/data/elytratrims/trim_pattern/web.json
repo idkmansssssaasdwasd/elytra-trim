@@ -1,0 +1,8 @@
+{
+  "asset_id": "elytratrims:web",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.elytratrims.web",
+    "fallback": "Web Armor Trim"
+  }
+}

@@ -1,0 +1,8 @@
+# Direct download link to ElytraTrims-pack.zip.
+# If you built this jar with the included GitHub workflow, it's already filled in.
+resource-pack-url: "@PACK_URL@"
+# Leave empty unless you edit the resource pack yourself.
+resource-pack-sha1: ""
+prompt: "This server uses a resource pack to show elytra trims."
+# true = players who decline the pack get kicked
+force: false

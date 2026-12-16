@@ -1,0 +1,8 @@
+{
+  "asset_id": "elytratrims:construction",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.elytratrims.construction",
+    "fallback": "Construction Armor Trim"
+  }
+}

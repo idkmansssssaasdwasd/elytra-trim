@@ -1,0 +1,6 @@
+name: ElytraTrims
+version: '1.0.0'
+main: me.elytratrims.ElytraTrimsPlugin
+bootstrapper: me.elytratrims.ElytraTrimsBootstrap
+api-version: '26.3'
+description: Elytra trims and dyes for vanilla clients. Port of KikuGie's Elytra Trims mod.

@@ -1,0 +1,8 @@
+{
+  "asset_id": "elytratrims:fly",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.elytratrims.fly",
+    "fallback": "Fly Armor Trim"
+  }
+}

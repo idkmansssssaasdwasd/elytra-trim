@@ -1,0 +1,8 @@
+{
+  "asset_id": "elytratrims:grid",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.elytratrims.grid",
+    "fallback": "Grid Armor Trim"
+  }
+}
